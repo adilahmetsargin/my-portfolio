@@ -8,8 +8,8 @@ const projects: Project[] = [
     description:
       "React + Expo style app mock. Simple UX for quick lists and sharing.",
     tech: ["React", "Redux Toolkit", "TypeScript"],
-    demo: "https://example.com/demo/shoppingly",
-    github: "https://github.com/yourusername/Shoppingly",
+    demo: "https://aasmy-shop.netlify.app/",
+    github: "https://github.com/adilahmetsargin/Shoppingly",
     image: null,
   },
   {
@@ -28,8 +28,8 @@ const projects: Project[] = [
     description:
       "This site — built with React and CSS. Mobile-first, animated.",
     tech: ["React", "CSS"],
-    demo: "https://example.com/demo/portfolio",
-    github: "https://github.com/yourusername/portfolio",
+    demo: "",
+    github: "https://github.com/adilahmetsargin/portfolio",
     image: null,
   },
   {
